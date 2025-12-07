@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-1
+  description: Test 1
+  annotations:
+    github.com/project-slug: alienzdummy/test-1
+spec:
+  type: website
+  lifecycle: experimental
+  owner: user:guest
